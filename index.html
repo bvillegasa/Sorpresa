@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2 Meses de Vernos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- PRIMERA VENTANA -->
+    <section id="ventana1" class="ventana">
+        <div class="fondo" id="fondo1"></div>
+        
+        <!-- Contenedor de efectos (rosas, corazones, arañas) -->
+        <div id="efectos-container"></div>
+        
+        <div class="contenido-ventana1">
+            <h1 class="titulo-principal">Tú eres mi camino, y siempre vas a ser mi camino</h1>
+            <p class="subtitulo">Hoy a las 7:00 pm se cumplen 2 meses de la primera vez que nos conocimos en persona mi amor</p>
+            
+            <!-- CRONÓMETRO -->
+            <div class="cronometro">
+                <div class="tiempo-item">
+                    <span class="numero" id="meses">0</span>
+                    <span class="label">Meses</span>
+                </div>
+                <div class="tiempo-item">
+                    <span class="numero" id="dias">0</span>
+                    <span class="label">Días</span>
+                </div>
+                <div class="tiempo-item">
+                    <span class="numero" id="horas">0</span>
+                    <span class="label">Horas</span>
+                </div>
+                <div class="tiempo-item">
+                    <span class="numero" id="minutos">0</span>
+                    <span class="label">Minutos</span>
+                </div>
+                <div class="tiempo-item">
+                    <span class="numero" id="segundos">0</span>
+                    <span class="label">Segundos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEGUNDA VENTANA -->
+    <section id="ventana2" class="ventana" style="display: none;">
+        <div class="fondo" id="fondo2"></div>
+
+        <!-- Contenedor de efectos para la segunda ventana -->
+        <div id="efectos-container-2"></div>
+
+        <!-- contenedor de imágenes laterales eliminado -->
+        
+        <div class="contenido-ventana2">
+            <img class="lado-img izquierda" src="imagen2.jpg" alt="Imagen izquierda">
+            <div class="texto-centro">
+                
+                <p>El día de hoy, exactamente hace dos meses, conocí presencialmente a la personita más importante de mi vida. La que me hace feliz con solo saber que existe y calma mis males con tan solo pensar en ella.</p>
+
+                <p>Desde que te vi bien por primera vez, me quedé completamente embobado por ti. Eres una chica maravillosa, encantadora, linda y tan perfecta que desestabilizas todo mi ser.</p>
+
+                <p>Lo único que quiero contigo es cuidarte, apoyarte, hacerte feliz y amarte con toda mi alma.</p>
+
+                <p>Tú eres la única persona que me motiva a seguir; todo lo que hago lo hago pensando en ti, y sin ti siento que ya no podría vivir.</p>
+
+                <p>Sé que cada uno de nosotros está ocupado con sus propios asuntos y que no siempre podemos vernos. A veces parece como si nos estuviéramos alejando y que los problemas del día a día nos pesan.</p>
+
+                <p>Pero estoy harto de ellas. Hay que hacer una elección, y yo te elijo a ti, porque te voy a seguir, te seguiré a todas partes... te seguiré el resto de mi vida.</p>
+            </div>
+            <img class="lado-img derecha" src="imagen1.jpg" alt="Imagen derecha">
+        </div>
+        
+        <!-- Reproductor de música para la segunda ventana -->
+        <audio id="musica" src="Phillip Phillips - Gone, Gone, Gone.mp3" loop></audio>
+        <button id="play-music" class="btn-music" aria-label="Reproducir música">🎵</button>
+        <!-- contenedor de imágenes dispersas eliminado -->
+    </section>
+
+    <!-- MODAL PARA BLOQUEAR SEGUNDA VENTANA -->
+    <div id="modal-bloqueado" class="modal-bloqueado">
+        <div class="contenido-modal">
+            <h2>Faltan</h2>
+            <p id="tiempo-restante" class="tiempo-restante">Cargando...</p>
+            <button id="btn-continuar" class="btn-continuar" style="display: none;">Continuar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
